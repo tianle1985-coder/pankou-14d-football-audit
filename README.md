@@ -13,7 +13,7 @@ Every settled match — **wins and losses alike** — is logged here in plain CS
 
 ## Live 7-Day Rolling Audit Summary
 
-- **Last Updated:** `2026-12-14 08:39 UTC`
+- **Last Updated:** `2026-12-14 09:15 UTC`
 - **7-Day Verified Accuracy:** **67.5%** (`56 / 83` settled calls)
 - **7-Day Exact Score Hits:** **15**
 - **Active Coverage:** `24` global leagues · `53,161` historical matches calibrated
