@@ -1,4 +1,8 @@
 Date_UTC,League,Home_Team,Away_Team,Model_14D_Call,Decimal_Odds,Full_Time_Score,Primary_Result,Exact_Score_Hit
+2026-12-14,Serie A,Juventus,Monza,Home Win (Juventus),8.4,1:2,LOSS,NO
+2026-12-14,Premier League,Hull City,Tottenham,X2 (Draw / Away),4.45,2:0,LOSS,NO
+2026-12-14,La Liga,Espanyol,Celta Vigo,1X (Home / Draw),2.77,1:1,WIN,YES
+2026-12-14,Liga Portugal,Benfica,Braga,Home Win (Benfica),1.27,3:2,WIN,NO
 2026-12-13,J1 League,Sanfrecce Hiroshima,Kashima Antlers,1X (Home / Draw),1.98,3:1,WIN,NO
 2026-12-13,J1 League,Urawa Reds,Kawasaki Frontale,1X (Home / Draw),2.83,0:3,LOSS,NO
 2026-12-13,Serie A,Lazio,AS Roma,X2 (Draw / Away),2.91,2:1,LOSS,NO
@@ -68,8 +72,3 @@ Date_UTC,League,Home_Team,Away_Team,Model_14D_Call,Decimal_Odds,Full_Time_Score,
 2026-12-08,UEFA Champions League,Aston Villa,PSG,X2 (Draw / Away),4.05,1:1,WIN,NO
 2026-12-08,UEFA Champions League,AEK Athens,Galatasaray,1X (Home / Draw),3.45,3:3,WIN,NO
 2026-12-08,UEFA Champions League,Man Utd,RB Leipzig,12 (No Draw),4.05,1:1,LOSS,NO
-2026-12-07,Serie A,Venezia,Sassuolo,1X (Home / Draw),2.15,2:1,WIN,YES
-2026-12-07,Serie A,Fiorentina,Cagliari,1X (Home / Draw),1.53,3:1,WIN,NO
-2026-12-07,Ligue 2,Rodez,Reims,X2 (Draw / Away),2.1,0:1,WIN,NO
-2026-12-07,La Liga,Sevilla,Malaga,Home Win (Sevilla),1.26,6:1,WIN,NO
-2026-12-07,Liga Portugal,Alverca,Moreirense,1X (Home / Draw),1.78,4:2,WIN,NO
