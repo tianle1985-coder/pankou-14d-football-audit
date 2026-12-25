@@ -1,7 +1,7 @@
 # Pankou AI Quant — Open 14D Football Prediction Audit & xG Dataset
 
-![Last Sync](https://img.shields.io/badge/Last%20Sync-2026-12-24-00e599?style=flat-square)
-![7D Verified Hit Rate](https://img.shields.io/badge/7D%20Verified%20Accuracy-73.7%25-38bdf8?style=flat-square)
+![Last Sync](https://img.shields.io/badge/Last%20Sync-2026-12-25-00e599?style=flat-square)
+![7D Verified Hit Rate](https://img.shields.io/badge/7D%20Verified%20Accuracy-75.5%25-38bdf8?style=flat-square)
 ![Historical Sample](https://img.shields.io/badge/Calibrated%20Sample-53,274%20Matches-fbbf24?style=flat-square)
 ![License](https://img.shields.io/badge/Data%20License-MIT-94a3b8?style=flat-square)
 
@@ -13,20 +13,20 @@ Every settled match — **wins and losses alike** — is logged here in plain CS
 
 ## Live 7-Day Rolling Audit Summary
 
-- **Last Updated:** `2026-12-24 09:15 UTC`
-- **7-Day Verified Accuracy:** **73.7%** (`42 / 57` settled calls)
-- **7-Day Exact Score Hits:** **19**
-- **Active Coverage:** `9` global leagues · `53,274` historical matches calibrated
+- **Last Updated:** `2026-12-25 09:15 UTC`
+- **7-Day Verified Accuracy:** **75.5%** (`37 / 49` settled calls)
+- **7-Day Exact Score Hits:** **16**
+- **Active Coverage:** `8` global leagues · `53,274` historical matches calibrated
 
 | Date (UTC) | Verified Hits / Settled | Accuracy | Exact Scores | Raw Audit File |
 | :--- | :---: | :---: | :---: | :---: |
+| `2026-12-24` | 0 / 0 | **0.0%** | 0 | [CSV](data/daily/2026-12-24.csv) |
 | `2026-12-23` | 0 / 0 | **0.0%** | 0 | [CSV](data/daily/2026-12-23.csv) |
 | `2026-12-22` | 2 / 3 | **66.7%** | 1 | [CSV](data/daily/2026-12-22.csv) |
 | `2026-12-21` | 3 / 5 | **60.0%** | 1 | [CSV](data/daily/2026-12-21.csv) |
 | `2026-12-20` | 11 / 15 | **73.3%** | 6 | [CSV](data/daily/2026-12-20.csv) |
 | `2026-12-19` | 14 / 19 | **73.7%** | 6 | [CSV](data/daily/2026-12-19.csv) |
 | `2026-12-18` | 7 / 7 | **100.0%** | 2 | [CSV](data/daily/2026-12-18.csv) |
-| `2026-12-17` | 5 / 8 | **62.5%** | 3 | [CSV](data/daily/2026-12-17.csv) |
 
 > Full interactive ledger & daily match breakdowns: **[pankou.me/track-record](https://pankou.me/track-record)**
 
@@ -38,7 +38,7 @@ Every settled match — **wins and losses alike** — is logged here in plain CS
 | :--- | :--- | :--- |
 | [`data/rolling_7d_audit.csv`](data/rolling_7d_audit.csv) | Complete 7-day rolling settled predictions with decimal odds, full-time scores & WIN/LOSS flags | CSV (UTF-8) |
 | [`data/daily/YYYY-MM-DD.csv`](data/daily/) | Immutable daily settled audit snapshots | CSV (UTF-8) |
-| [`data/kaggle_xg_poisson_snapshot.csv`](data/kaggle_xg_poisson_snapshot.csv) | Live Elo, xG, 1X2 probabilities, Over 2.5, BTTS & Risk Gate grades across 56 global fixtures | CSV (UTF-8) |
+| [`data/kaggle_xg_poisson_snapshot.csv`](data/kaggle_xg_poisson_snapshot.csv) | Live Elo, xG, 1X2 probabilities, Over 2.5, BTTS & Risk Gate grades across 67 global fixtures | CSV (UTF-8) |
 
 ---
 
