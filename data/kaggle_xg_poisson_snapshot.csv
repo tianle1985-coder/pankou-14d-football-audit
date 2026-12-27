@@ -1,71 +1,92 @@
 Kickoff_Date_UTC,Kickoff_Time_UTC,League,Category,Status,Home_Team,Away_Team,Home_Elo,Away_Elo,Home_xG,Away_xG,Total_xG,Model_Home_Pct,Model_Draw_Pct,Model_Away_Pct,Over_2_5_Pct,BTTS_Yes_Pct,Top_Exact_Score,Risk_Gate_Grade
-2026-12-26,12:30,Premier League,top5,LIVE,Aston Villa,Leeds Utd,1685,1656,1.5,1.13,2.63,45.5,26.2,28.4,51.3,55.7,1-1,SAFE
-2026-12-26,15:00,Premier League,top5,LIVE,Everton,Sunderland,1543,1452,1.51,0.88,2.4,51.7,27.6,20.7,42.8,47.6,1-1,SAFE
-2026-12-26,15:00,Premier League,top5,LIVE,Tottenham,Bournemouth,1539,1584,1.6,1.28,2.88,44.1,25.7,30.3,54.9,59.7,1-1,SAFE
-2026-12-26,15:00,Premier League,top5,LIVE,Ipswich Town,Brentford FC,1482,1621,1.02,2.06,3.09,18.7,20.9,60.4,59.4,59.6,1-2,SAFE
-2026-12-26,17:30,Premier League,top5,LIVE,Hull City,Liverpool,1621,1646,1.03,2.0,3.03,15.2,18.7,66.2,58.3,58.7,1-2,NOTICE
-2026-12-26,20:00,Premier League,top5,LIVE,Newcastle,Man City,1593,1729,1.27,1.77,3.04,24.8,22.5,52.7,58.6,63.8,1-2,SAFE
-2026-12-26,12:30,Championship,global,LIVE,Bolton Wanderers,Burnley,1463,1369,1.6,1.29,2.89,42.7,25.0,32.3,55.2,62.0,1-1,SAFE
-2026-12-26,15:00,Championship,global,LIVE,Stoke City,Wrexham,1468,1441,1.49,0.8,2.29,46.6,30.6,22.8,36.1,43.8,1-0,SAFE
-2026-12-26,15:00,Championship,global,LIVE,West Ham,Norwich,1542,1447,1.88,1.12,3.0,57.1,22.1,20.8,57.7,59.6,2-1,SAFE
-2026-12-26,15:00,Championship,global,LIVE,Wolves,Swansea,1476,1480,1.9,0.98,2.88,64.1,20.2,15.7,59.5,54.8,2-1,SAFE
-2026-12-26,15:00,Championship,global,LIVE,Charlton Athletic,Southampton,1349,1642,1.12,1.66,2.78,23.9,23.6,52.5,52.6,58.4,1-2,SAFE
-2026-12-26,08:40,A-League Men,global,LIVE,Western Sydney,Newcastle Jets,1408,1440,2.08,1.46,3.55,56.3,20.1,23.5,68.6,70.9,2-1,NOTICE
-2026-12-26,08:40,A-League Men,global,LIVE 30',Western Sydney Wanderers FC,Newcastle Jets,1636,1524,2.17,1.38,3.55,55.5,20.2,24.3,68.8,66.6,2-1,SAFE
-2026-12-26,15:00,Premier League,top5,UPCOMING,Fulham,Brighton,1550,1550,0.98,1.5,2.47,19.4,25.8,54.8,45.1,49.1,1-1,SAFE
-2026-12-26,12:30,Championship,global,UPCOMING,Sheffield United,Middlesbrough,1552,1608,1.08,1.42,2.5,28.6,26.5,44.9,45.5,50.1,1-1,SAFE
-2026-12-26,15:00,Championship,global,UPCOMING,Blackburn Rovers,Birmingham City,1552,1608,1.08,1.42,2.5,28.6,26.5,44.9,45.5,50.1,1-1,SAFE
-2026-12-26,15:00,Championship,global,UPCOMING,Cardiff City,Millwall,1612,1548,1.75,1.33,3.08,47.3,23.5,29.2,59.4,60.8,1-1,SAFE
-2026-12-26,15:00,Championship,global,UPCOMING,Lincoln City,West Bromwich Albion,1536,1624,0.88,1.4,2.28,23.4,28.2,48.4,39.6,44.4,0-1,SAFE
-2026-12-26,15:00,Championship,global,UPCOMING,Portsmouth,Watford,1626,1534,1.48,0.93,2.41,49.8,26.7,23.5,43.1,47.0,1-0,SAFE
-2026-12-26,15:00,Championship,global,UPCOMING,Preston North End,Derby County,1581,1579,1.18,1.17,2.35,36.0,28.6,35.4,41.5,47.8,1-1,SAFE
-2026-12-26,15:00,Championship,global,UPCOMING,Queens Park Rangers,Bristol City,1655,1505,1.79,0.88,2.67,59.0,22.6,18.4,49.7,49.3,1-0,MODERATE
-2026-12-26,15:00,Championship,global,UPCOMING,West Ham United,Norwich City,1643,1517,1.76,0.99,2.75,56.0,22.8,21.2,51.8,52.3,1-0,SAFE
-2026-12-26,15:00,Championship,global,UPCOMING,Wolverhampton Wanderers,Swansea City,1666,1494,1.91,0.87,2.78,62.2,21.1,16.7,52.4,50.2,1-0,MODERATE
-2026-12-26,16:15,Serie B,global,UPCOMING,US Avellino,Juve Stabia,1634,1526,1.62,0.97,2.59,52.8,24.7,22.5,47.8,50.0,1-0,SAFE
-2026-12-26,12:30,Belgian Pro League,global,UPCOMING,Club Brugge,Royal Charleroi SC,1704,1456,2.53,0.9,3.43,72.9,15.8,11.3,66.6,56.5,2-0,SAFE
-2026-12-26,15:00,Belgian Pro League,global,UPCOMING,KV Kortrijk,Cercle Brugge KSV,1578,1582,1.25,1.28,2.53,35.7,27.0,37.3,46.2,51.6,1-1,SAFE
-2026-12-26,17:15,Belgian Pro League,global,UPCOMING,OH Leuven,KVC Westerlo,1612,1548,1.7,1.29,2.99,46.8,24.4,28.8,57.5,59.3,1-1,SAFE
-2026-12-26,19:45,Belgian Pro League,global,UPCOMING,RAAL La Louvière,Waasland-Beveren,1572,1588,1.22,1.32,2.54,34.3,27.0,38.7,46.5,51.6,1-1,SAFE
-2026-12-26,19:45,Belgian Pro League,global,UPCOMING,Standard Liege,Union St.-Gilloise,1489,1671,0.84,1.95,2.79,15.6,20.7,63.7,52.6,49.7,0-1,MODERATE
-2026-12-26,15:00,Scottish Premiership,global,UPCOMING,Celtic,Motherwell,1754,1406,3.02,0.77,3.79,82.6,10.9,6.5,72.9,54.5,3-0,SAFE
-2026-12-26,15:00,Scottish Premiership,global,UPCOMING,Dundee,St Mirren,1582,1578,1.24,1.23,2.47,36.6,27.6,35.8,44.7,50.3,1-1,SAFE
-2026-12-26,15:00,Scottish Premiership,global,UPCOMING,Falkirk,Dundee United,1578,1582,1.44,1.47,2.91,36.5,25.5,38.0,55.6,58.9,1-1,SAFE
-2026-12-26,15:00,Scottish Premiership,global,UPCOMING,St Johnstone,Aberdeen,1594,1566,1.37,1.2,2.57,40.8,26.5,32.7,47.3,52.1,1-1,SAFE
-2026-12-26,17:45,Scottish Premiership,global,UPCOMING,Kilmarnock,Rangers,1446,1714,0.83,2.55,3.38,10.0,15.2,74.8,65.6,54.2,0-2,SAFE
-2026-12-27,14:00,Premier League,top5,UPCOMING,Coventry City,Chelsea,1508,1652,1.0,1.91,2.91,19.6,21.5,58.9,55.4,54.4,0-1,MODERATE
-2026-12-27,16:30,Premier League,top5,UPCOMING,Manchester United,Nottingham Forest,1614,1546,1.56,1.14,2.7,47.2,25.1,27.7,50.5,53.8,1-1,SAFE
-2026-12-27,19:00,Premier League,top5,UPCOMING,Crystal Palace,Arsenal,1470,1690,0.78,2.13,2.91,12.6,18.5,68.9,55.3,49.0,0-2,SAFE
-2026-12-27,16:00,AFC Champions League,cups,UPCOMING,Al Nassr,Al Wasl,1699,1619,1.65,1.04,2.69,52.8,23.0,24.2,50.5,52.2,1-0,SAFE
-2026-12-27,15:30,Liga Portugal,global,UPCOMING,Santa Clara,Estrela,1624,1536,1.48,0.96,2.44,49.0,26.6,24.4,43.8,48.0,1-0,SAFE
+2026-12-27,14:00,Premier League,top5,LIVE,Coventry,Chelsea,1456,1593,1.24,1.91,3.15,20.3,21.0,58.7,61.0,61.9,1-2,SAFE
+2026-12-27,19:00,Premier League,top5,LIVE,Crystal Palace,Arsenal,1505,1828,0.9,2.01,2.91,11.8,17.6,70.7,55.6,54.4,0-2,INTERCEPT
+2026-12-27,15:30,Liga Portugal,global,LIVE,Santa Clara,Estrela Amadora,1534,1506,1.48,1.03,2.51,50.8,26.8,22.5,45.9,50.4,1-1,NOTICE
+2026-12-27,09:00,A-League Men,global,LIVE,Adelaide United,Central Coast,1415,1405,1.92,1.26,3.18,56.2,21.0,22.7,61.6,65.3,2-1,SAFE
+2026-12-27,09:00,A-League Men,global,LIVE 9',Adelaide United FC,Central Coast Mariners FC,1636,1524,1.96,1.21,3.17,54.5,22.3,23.2,61.4,60.7,1-1,SAFE
+2026-12-27,14:00,Premier League,top5,UPCOMING,Coventry City,Chelsea,1505,1655,0.92,1.84,2.76,18.5,22.3,59.2,51.9,51.1,0-1,MODERATE
+2026-12-27,16:30,Premier League,top5,UPCOMING,Manchester United,Nottingham Forest,1615,1545,1.52,1.09,2.61,47.1,25.7,27.2,48.2,51.9,1-1,SAFE
+2026-12-27,16:00,AFC Champions League,cups,UPCOMING,Al-Nassr,Al-Wasl,1550,1550,1.79,1.52,3.31,46.1,23.3,30.6,64.3,68.4,2-1,INTERCEPT
+2026-12-27,11:30,Serie B,global,UPCOMING,Modena,Palermo,1598,1562,1.21,1.01,2.22,39.9,30.0,30.1,38.0,44.8,1-1,SAFE
+2026-12-27,14:00,Serie B,global,UPCOMING,Arezzo,Vicenza,1611,1549,1.26,0.9,2.16,43.6,30.4,26.0,36.3,42.7,1-0,SAFE
+2026-12-27,14:00,Serie B,global,UPCOMING,Catanzaro,Empoli,1636,1524,1.68,0.99,2.67,53.6,24.0,22.4,49.7,51.4,1-0,SAFE
+2026-12-27,14:00,Serie B,global,UPCOMING,Cremonese,Ascoli,1616,1544,1.45,1.02,2.47,46.9,26.7,26.4,44.7,49.1,1-1,SAFE
+2026-12-27,14:00,Serie B,global,UPCOMING,Mantova,Padova,1680,1480,1.96,0.76,2.72,66.0,20.3,13.7,50.9,46.8,1-0,MODERATE
+2026-12-27,14:00,Serie B,global,UPCOMING,Sudtirol,Carrarese,1576,1584,0.98,1.03,2.01,32.1,33.3,34.6,32.1,40.5,1-1,MODERATE
+2026-12-27,14:00,Serie B,global,UPCOMING,Virtus Entella,Benevento,1551,1609,0.95,1.28,2.23,26.9,29.7,43.4,38.2,44.6,1-1,SAFE
+2026-12-27,16:15,Serie B,global,UPCOMING,Cesena,Pisa,1550,1610,1.09,1.46,2.55,28.3,26.2,45.5,46.8,51.0,1-1,SAFE
+2026-12-27,18:30,Serie B,global,UPCOMING,Sampdoria,Hellas Verona,1572,1588,1.02,1.11,2.13,32.0,31.4,36.6,35.5,43.1,1-1,SAFE
+2026-12-27,12:30,Belgian Pro League,global,UPCOMING,Anderlecht,Sint-Truidense,1634,1526,1.88,1.16,3.04,53.6,23.0,23.4,58.6,58.5,1-1,SAFE
+2026-12-27,15:00,Belgian Pro League,global,UPCOMING,Racing Genk,Lommel SK,1698,1462,2.45,0.92,3.37,71.2,16.6,12.2,65.4,56.7,2-0,SAFE
+2026-12-27,17:30,Belgian Pro League,global,UPCOMING,KAA Gent,Antwerp,1658,1502,1.84,0.89,2.73,59.8,22.2,18.0,51.1,50.1,1-0,MODERATE
+2026-12-27,18:15,Belgian Pro League,global,UPCOMING,KV Mechelen,Zulte-Waregem,1564,1596,1.12,1.31,2.43,31.4,28.0,40.6,43.6,49.3,1-1,SAFE
+2026-12-27,12:00,Scottish Premiership,global,UPCOMING,Heart of Midlothian,Hibernian,1671,1489,1.95,0.84,2.79,63.7,20.7,15.6,52.6,49.7,1-0,MODERATE
 2026-12-28,18:00,Liga Portugal,global,UPCOMING,Maritimo,Braga,1505,1655,0.83,1.72,2.55,17.9,23.6,58.5,46.7,46.9,0-1,MODERATE
 2026-12-28,18:45,Liga Portugal,global,UPCOMING,Gil Vicente,Arouca,1617,1543,1.39,0.95,2.34,46.5,28.0,25.5,41.2,46.3,1-0,SAFE
-2026-12-28,20:45,Liga Portugal,global,UPCOMING,FC Porto,C.D. Nacional,1794,1366,3.31,0.54,3.85,90.3,6.6,3.1,73.9,45.6,3-0,SAFE
-2026-12-29,19:30,Premier League,top5,UPCOMING,Hull City,Leeds United,1514,1646,0.83,1.62,2.45,19.0,25.4,55.6,44.0,45.8,0-1,SAFE
-2026-12-29,19:30,Premier League,top5,UPCOMING,Tottenham Hotspur,Brighton & Hove Albion,1582,1578,1.3,1.27,2.57,37.4,26.8,35.8,47.2,52.3,1-1,SAFE
-2026-12-29,20:15,Premier League,top5,UPCOMING,Everton,Manchester City,1512,1648,0.97,1.81,2.78,20.0,22.6,57.4,52.4,52.4,0-1,SAFE
-2026-12-29,18:00,Championship,global,UPCOMING,Wrexham,Blackburn Rovers,1573,1555,1.41,1.09,2.5,44.0,27.1,28.9,45.4,50.2,1-1,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,Bristol City,Stoke City,1495,1634,1.07,1.44,2.51,28.0,26.5,45.5,45.7,50.1,1-1,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,Burnley,Lincoln City,1483,1507,1.3,1.17,2.47,38.9,28.6,32.5,44.5,50.4,1-1,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,Derby County,Sheffield United,1495,1573,1.18,1.28,2.46,33.2,28.8,38.0,44.2,50.3,1-1,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,Middlesbrough,Bolton Wanderers,1652,1561,1.61,0.97,2.58,54.4,22.1,23.5,48.0,49.5,1-0,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,Millwall,Portsmouth,1525,1555,1.29,1.18,2.47,38.2,28.8,33.0,44.5,50.4,1-1,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,Norwich City,Charlton Athletic,1573,1531,1.48,1.05,2.53,47.2,25.7,27.1,46.3,50.3,1-1,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,Swansea City,Queens Park Rangers,1592,1573,1.42,1.09,2.51,44.1,27.0,28.9,45.6,50.4,1-1,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,Watford,Wolverhampton Wanderers,1501,1634,1.08,1.43,2.51,28.5,26.8,44.7,45.6,50.3,1-1,SAFE
-2026-12-29,19:45,Championship,global,UPCOMING,West Bromwich Albion,Preston North End,1634,1471,1.81,0.84,2.65,65.4,16.0,18.6,50.5,47.1,1-0,MODERATE
-2026-12-29,20:00,Championship,global,UPCOMING,Birmingham City,Cardiff City,1598,1549,1.5,1.04,2.54,48.2,25.3,26.5,46.6,50.3,1-0,SAFE
-2026-12-29,20:15,Championship,global,UPCOMING,Southampton,West Ham United,1616,1586,1.45,1.07,2.52,45.6,26.4,28.0,46.0,50.3,1-1,SAFE
-2026-12-29,18:45,Liga Portugal,global,UPCOMING,Casa Pia,FC Famalicao,1562,1598,1.11,1.33,2.44,31.0,27.4,41.6,43.9,49.4,1-1,SAFE
-2026-12-29,20:45,Liga Portugal,global,UPCOMING,Benfica,Sporting CP,1648,1512,2.04,1.14,3.18,58.2,21.2,20.6,61.6,59.7,2-1,MODERATE
+2026-12-28,20:45,Liga Portugal,global,UPCOMING,FC Porto,C.D. Nacional,1793,1367,3.28,0.57,3.85,89.4,7.1,3.5,73.9,47.0,3-0,SAFE
+2026-12-29,19:30,Premier League,top5,UPCOMING,Hull City,Leeds United,1522,1638,0.87,1.56,2.43,20.7,26.2,53.1,43.5,46.3,0-1,SAFE
+2026-12-29,19:30,Premier League,top5,UPCOMING,Tottenham Hotspur,Brighton & Hove Albion,1574,1586,1.19,1.26,2.45,34.3,28.0,37.7,44.1,49.9,1-1,SAFE
+2026-12-29,20:15,Premier League,top5,UPCOMING,Everton,Manchester City,1508,1652,0.96,1.84,2.8,19.3,22.2,58.5,52.8,52.4,0-1,MODERATE
+2026-12-29,18:00,Championship,global,UPCOMING,Wrexham,Blackburn Rovers,1641,1519,1.58,0.86,2.44,54.1,25.5,20.4,43.8,46.2,1-0,SAFE
+2026-12-29,19:45,Championship,global,UPCOMING,Bristol City,Stoke City,1563,1597,1.1,1.3,2.4,31.2,27.8,41.0,42.9,48.6,1-1,SAFE
+2026-12-29,19:45,Championship,global,UPCOMING,Burnley,Lincoln City,1600,1560,1.34,1.1,2.44,41.9,27.4,30.7,43.9,49.3,1-1,SAFE
+2026-12-29,19:45,Championship,global,UPCOMING,Derby County,Sheffield United,1556,1604,1.04,1.33,2.37,28.9,28.0,43.1,42.0,47.7,1-1,SAFE
+2026-12-29,19:45,Championship,global,UPCOMING,Middlesbrough,Bolton Wanderers,1696,1464,2.48,0.96,3.44,71.0,16.3,12.7,66.8,58.1,2-0,SAFE
+2026-12-29,19:45,Championship,global,UPCOMING,Millwall,Portsmouth,1616,1544,1.38,0.96,2.34,46.1,27.9,26.0,41.2,46.3,1-0,SAFE
+2026-12-29,19:45,Championship,global,UPCOMING,Norwich City,Charlton Athletic,1674,1486,1.99,0.84,2.83,64.8,20.0,15.2,53.5,49.9,1-0,MODERATE
+2026-12-29,19:45,Championship,global,UPCOMING,Swansea City,Queens Park Rangers,1600,1560,1.41,1.16,2.57,42.8,26.1,31.1,47.3,51.8,1-1,SAFE
+2026-12-29,19:45,Championship,global,UPCOMING,Watford,Wolverhampton Wanderers,1480,1680,0.78,1.97,2.75,14.0,20.2,65.8,51.6,47.6,0-1,MODERATE
+2026-12-29,19:45,Championship,global,UPCOMING,West Bromwich Albion,Preston North End,1706,1454,2.11,0.64,2.75,72.0,17.9,10.1,51.5,43.2,2-0,SAFE
+2026-12-29,20:00,Championship,global,UPCOMING,Birmingham City,Cardiff City,1627,1533,1.86,1.24,3.1,51.9,22.8,25.3,59.9,60.2,1-1,SAFE
+2026-12-29,20:15,Championship,global,UPCOMING,Southampton,West Ham United,1574,1586,1.46,1.53,2.99,36.1,24.7,39.2,57.5,60.2,1-1,SAFE
+2026-12-29,18:45,Liga Portugal,global,UPCOMING,Casa Pia,FC Famalicao,1562,1598,1.11,1.32,2.43,31.1,27.7,41.2,43.6,49.2,1-1,SAFE
+2026-12-29,20:45,Liga Portugal,global,UPCOMING,Benfica,Sporting CP,1650,1510,2.06,1.14,3.2,58.5,21.0,20.5,62.0,59.9,2-1,MODERATE
 2026-12-30,19:30,Premier League,top5,UPCOMING,Coventry City,Brentford,1530,1630,1.12,1.76,2.88,24.3,23.0,52.7,54.8,56.0,1-1,SAFE
 2026-12-30,19:30,Premier League,top5,UPCOMING,Crystal Palace,AFC Bournemouth,1538,1622,1.09,1.6,2.69,25.8,24.8,49.4,50.3,53.2,1-1,SAFE
-2026-12-30,19:30,Premier League,top5,UPCOMING,Fulham,Arsenal,1494,1666,0.84,1.88,2.72,16.3,21.8,61.9,50.9,49.0,0-1,MODERATE
-2026-12-30,19:30,Premier League,top5,UPCOMING,Manchester United,Sunderland,1658,1502,1.84,0.9,2.74,59.8,22.2,18.0,51.4,50.5,1-0,MODERATE
+2026-12-30,19:30,Premier League,top5,UPCOMING,Fulham,Arsenal,1480,1680,0.77,1.98,2.75,13.7,20.3,66.0,51.5,47.3,0-1,MODERATE
+2026-12-30,19:30,Premier League,top5,UPCOMING,Manchester United,Sunderland,1658,1502,1.88,0.92,2.8,60.2,21.7,18.1,52.8,51.6,1-0,MODERATE
 2026-12-30,19:30,Premier League,top5,UPCOMING,Newcastle United,Nottingham Forest,1610,1550,1.49,1.12,2.61,45.7,25.9,28.4,48.2,52.3,1-1,SAFE
-2026-12-30,20:15,Premier League,top5,UPCOMING,Aston Villa,Liverpool,1570,1590,1.58,1.71,3.29,35.6,23.0,41.4,63.9,64.9,1-1,SAFE
-2026-12-30,20:15,Premier League,top5,UPCOMING,Ipswich Town,Chelsea,1514,1646,1.04,1.87,2.91,20.8,21.9,57.3,55.5,55.1,0-1,SAFE
+2026-12-30,20:15,Premier League,top5,UPCOMING,Aston Villa,Liverpool,1574,1586,1.53,1.6,3.13,36.4,24.0,39.6,60.5,62.5,1-1,SAFE
+2026-12-30,20:15,Premier League,top5,UPCOMING,Ipswich Town,Chelsea,1511,1649,1.04,1.91,2.95,20.4,21.4,58.2,56.4,55.4,0-1,MODERATE
 2026-12-30,20:15,Liga Portugal,global,UPCOMING,Estoril,Alverca,1582,1578,1.25,1.23,2.48,36.7,27.4,35.9,45.0,50.5,1-1,SAFE
 2026-12-31,13:10,Saudi Pro League,global,UPCOMING,Al Ettifaq,Al Fayha,1625,1535,1.64,1.08,2.72,50.6,24.1,25.3,51.1,53.4,1-1,SAFE
 2026-12-31,15:10,Saudi Pro League,global,UPCOMING,Al Kholood,Al Hazem,1624,1536,1.69,1.15,2.84,50.6,23.4,26.0,53.9,55.7,1-1,SAFE
 2026-12-31,17:00,Saudi Pro League,global,UPCOMING,Al Ittihad,Al Taawoun,1658,1502,1.93,0.97,2.9,60.4,21.0,18.6,55.2,53.6,1-0,MODERATE
+2027-01-01,20:00,Premier League,top5,UPCOMING,Leeds United,Everton,1633,1527,1.51,0.88,2.39,51.4,26.8,21.8,42.5,46.1,1-0,SAFE
+2027-01-01,12:30,Championship,global,UPCOMING,Millwall,Wolverhampton Wanderers,1536,1629,1.15,1.32,2.47,31.9,28.5,39.6,44.5,50.3,1-1,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,Birmingham City,Portsmouth,1606,1553,1.51,1.03,2.54,48.8,25.0,26.2,46.7,50.1,1-0,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,Bristol City,West Ham United,1496,1582,1.17,1.3,2.47,32.5,28.6,38.9,44.5,50.4,1-1,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,Derby County,Blackburn Rovers,1496,1548,1.23,1.21,2.44,35.8,29.0,35.2,43.7,49.9,1-1,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,Middlesbrough,Preston North End,1640,1473,1.82,0.84,2.66,65.7,16.0,18.3,50.8,47.2,1-0,MODERATE
+2027-01-01,15:00,Championship,global,UPCOMING,Norwich City,Lincoln City,1571,1507,1.54,1.01,2.55,50.4,24.2,25.4,47.0,49.9,1-0,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,Southampton,Cardiff City,1606,1542,1.54,1.01,2.55,50.4,24.2,25.4,47.0,49.9,1-0,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,Swansea City,Charlton Athletic,1588,1542,1.49,1.04,2.53,47.8,25.5,26.7,46.3,50.1,1-1,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,Watford,Queens Park Rangers,1501,1571,1.19,1.26,2.45,34.0,28.9,37.1,44.0,50.1,1-1,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,West Bromwich Albion,Stoke City,1629,1623,1.38,1.11,2.49,42.5,27.7,29.8,45.1,50.3,1-1,SAFE
+2027-01-01,15:00,Championship,global,UPCOMING,Wrexham,Bolton Wanderers,1582,1571,1.4,1.11,2.51,43.1,27.4,29.5,45.6,50.7,1-1,SAFE
+2027-01-01,17:30,Championship,global,UPCOMING,Burnley,Sheffield United,1478,1582,1.14,1.35,2.49,30.9,28.1,41.0,45.0,50.5,1-1,SAFE
+2027-01-02,13:00,La Liga,top5,UPCOMING,Rayo Vallecano,Atlético Madrid,1514,1646,0.94,1.74,2.68,20.2,23.2,56.6,50.0,50.6,0-1,SAFE
+2027-01-02,15:15,La Liga,top5,UPCOMING,Levante,Valencia,1585,1575,1.22,1.16,2.38,37.2,28.4,34.4,42.3,48.4,1-1,SAFE
+2027-01-02,17:30,La Liga,top5,UPCOMING,Real Sociedad,Osasuna,1651,1509,1.8,0.94,2.74,58.1,22.5,19.4,51.5,51.3,1-0,MODERATE
+2027-01-02,20:00,La Liga,top5,UPCOMING,Espanyol,Barcelona,1415,1745,0.78,2.91,3.69,7.2,11.8,81.0,71.3,54.3,0-2,SAFE
+2027-01-02,11:30,Serie A,top5,UPCOMING,Cagliari,Genoa,1582,1578,0.95,0.93,1.88,34.7,32.0,33.3,29.1,37.1,0-0,SAFE
+2027-01-02,14:00,Serie A,top5,UPCOMING,Fiorentina,Lazio,1544,1616,1.17,1.61,2.78,27.9,24.1,48.0,52.5,55.2,1-1,SAFE
+2027-01-02,14:00,Serie A,top5,UPCOMING,Torino,Venezia,1603,1557,1.3,1.03,2.33,42.3,28.6,29.1,41.0,46.9,1-1,SAFE
+2027-01-02,17:00,Serie A,top5,UPCOMING,AS Roma,Frosinone,1681,1479,2.75,1.3,4.05,68.3,15.9,15.8,76.9,69.2,2-1,SAFE
+2027-01-02,19:45,Serie A,top5,UPCOMING,Monza,AC Milan,1514,1646,0.91,1.7,2.61,20.1,23.7,56.2,48.2,49.2,0-1,SAFE
+2027-01-02,16:00,Ligue 1,top5,UPCOMING,Brest,Marseille,1578,1582,1.31,1.35,2.66,36.4,25.8,37.8,49.6,54.0,1-1,SAFE
+2027-01-02,20:00,Ligue 1,top5,UPCOMING,AS Monaco,Nice,1624,1536,1.59,1.05,2.64,49.9,24.9,25.2,49.0,51.9,1-1,SAFE
+2027-01-02,20:00,Ligue 1,top5,UPCOMING,Lorient,AJ Auxerre,1648,1512,1.64,0.83,2.47,56.2,24.9,18.9,44.6,46.0,1-0,SAFE
+2027-01-02,20:00,Ligue 1,top5,UPCOMING,Toulouse,Angers,1674,1486,2.01,0.86,2.87,64.7,19.9,15.4,54.5,50.8,2-0,MODERATE
+2027-01-02,20:00,Ligue 1,top5,UPCOMING,Troyes,Stade Rennais,1540,1620,1.1,1.59,2.69,26.5,24.6,48.9,50.3,53.1,1-1,SAFE
+2027-01-02,13:00,La Liga 2,global,UPCOMING,Eibar,Real Sociedad II,1652,1508,1.78,0.91,2.69,58.1,22.8,19.1,50.2,50.2,1-0,MODERATE
+2027-01-02,15:15,La Liga 2,global,UPCOMING,Girona,CD Sabadell,1628,1532,1.55,0.96,2.51,50.7,25.7,23.6,45.6,48.8,1-0,SAFE
+2027-01-02,17:30,La Liga 2,global,UPCOMING,Real Valladolid,Burgos,1626,1534,1.52,0.97,2.49,49.9,26.0,24.1,45.2,48.7,1-0,SAFE
+2027-01-02,20:00,La Liga 2,global,UPCOMING,Granada,Almería,1585,1575,1.23,1.17,2.4,37.4,28.2,34.4,42.8,48.9,1-1,SAFE
+2027-01-02,18:00,Ligue 2,global,UPCOMING,Clermont Foot,Pau,1556,1604,1.04,1.33,2.37,29.1,28.1,42.8,42.0,47.7,1-1,SAFE
+2027-01-02,18:00,Ligue 2,global,UPCOMING,Dijon FCO,Nantes,1572,1588,1.22,1.32,2.54,34.3,26.8,38.9,46.5,51.6,1-1,SAFE
+2027-01-02,18:00,Ligue 2,global,UPCOMING,Dunkerque,Boulogne,1592,1568,1.32,1.17,2.49,39.8,27.2,33.0,45.2,50.5,1-1,SAFE
+2027-01-02,18:00,Ligue 2,global,UPCOMING,Grenoble,Sochaux,1591,1569,1.18,1.05,2.23,38.1,30.1,31.8,38.2,45.2,1-1,SAFE
+2027-01-02,18:00,Ligue 2,global,UPCOMING,Montpellier,Guingamp,1622,1538,1.51,1.01,2.52,48.8,26.0,25.2,46.0,49.6,1-1,SAFE
+2027-01-02,18:00,Ligue 2,global,UPCOMING,Rodez Aveyron,Red Star FC 93,1580,1580,1.35,1.35,2.7,37.2,25.5,37.3,50.6,54.8,1-1,SAFE
+2026-12-27,07:00,A-League Men,global,FT,Melbourne City,Auckland FC,1538,1604,1.53,1.13,2.65,48.2,26.2,25.6,46.8,53.6,1-1,SAFE

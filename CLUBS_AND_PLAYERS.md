@@ -1,4 +1,4 @@
-# Evergreen Top-5 European Clubs & Top Scorers Directory (2026-12-26)
+# Evergreen Top-5 European Clubs & Top Scorers Directory (2026-12-27)
 
 Auto-synced twice daily by **[Pankou AI Quant](https://pankou.me)**. Every link points to a live, free server-rendered analytics hub.
 
@@ -62,24 +62,24 @@ Auto-synced twice daily by **[Pankou AI Quant](https://pankou.me)**. Every link 
 | League | Rank | Club | W-D-L | Pts |
 | :--- | :---: | :--- | :---: | :---: |
 | [Premier League](https://pankou.me/league/premier-league) | #1 | [Arsenal](https://pankou.me/team/arsenal?utm_source=github) | 11-4-1 | **37** |
-| [Premier League](https://pankou.me/league/premier-league) | #2 | [Manchester City](https://pankou.me/team/manchester-city?utm_source=github) | 9-4-3 | **31** |
-| [Premier League](https://pankou.me/league/premier-league) | #3 | [Brighton & Hove Albion](https://pankou.me/team/brighton-hove-albion?utm_source=github) | 9-3-4 | **30** |
-| [Premier League](https://pankou.me/league/premier-league) | #4 | [Liverpool](https://pankou.me/team/liverpool?utm_source=github) | 8-5-3 | **29** |
-| [Premier League](https://pankou.me/league/premier-league) | #5 | [Leeds United](https://pankou.me/team/leeds-united?utm_source=github) | 7-6-3 | **27** |
-| [Premier League](https://pankou.me/league/premier-league) | #6 | [Brentford](https://pankou.me/team/brentford?utm_source=github) | 6-7-3 | **25** |
-| [Premier League](https://pankou.me/league/premier-league) | #7 | [Aston Villa](https://pankou.me/team/aston-villa?utm_source=github) | 6-7-3 | **25** |
-| [Premier League](https://pankou.me/league/premier-league) | #8 | [Newcastle United](https://pankou.me/team/newcastle-united?utm_source=github) | 7-4-5 | **25** |
-| [Premier League](https://pankou.me/league/premier-league) | #9 | [Hull City](https://pankou.me/team/hull-city?utm_source=github) | 6-6-4 | **24** |
+| [Premier League](https://pankou.me/league/premier-league) | #2 | [Brighton & Hove Albion](https://pankou.me/team/brighton-hove-albion?utm_source=github) | 10-3-4 | **33** |
+| [Premier League](https://pankou.me/league/premier-league) | #3 | [Manchester City](https://pankou.me/team/manchester-city?utm_source=github) | 9-4-3 | **31** |
+| [Premier League](https://pankou.me/league/premier-league) | #4 | [Liverpool](https://pankou.me/team/liverpool?utm_source=github) | 8-6-3 | **30** |
+| [Premier League](https://pankou.me/league/premier-league) | #5 | [Aston Villa](https://pankou.me/team/aston-villa?utm_source=github) | 7-7-3 | **28** |
+| [Premier League](https://pankou.me/league/premier-league) | #6 | [Leeds United](https://pankou.me/team/leeds-united?utm_source=github) | 7-6-4 | **27** |
+| [Premier League](https://pankou.me/league/premier-league) | #7 | [Brentford](https://pankou.me/team/brentford?utm_source=github) | 6-8-3 | **26** |
+| [Premier League](https://pankou.me/league/premier-league) | #8 | [Hull City](https://pankou.me/team/hull-city?utm_source=github) | 6-7-4 | **25** |
+| [Premier League](https://pankou.me/league/premier-league) | #9 | [Newcastle United](https://pankou.me/team/newcastle-united?utm_source=github) | 7-4-5 | **25** |
 | [Premier League](https://pankou.me/league/premier-league) | #10 | [Chelsea](https://pankou.me/team/chelsea?utm_source=github) | 7-2-7 | **23** |
-| [Premier League](https://pankou.me/league/premier-league) | #11 | [AFC Bournemouth](https://pankou.me/team/afc-bournemouth?utm_source=github) | 6-5-5 | **23** |
-| [Premier League](https://pankou.me/league/premier-league) | #12 | [Tottenham Hotspur](https://pankou.me/team/tottenham-hotspur?utm_source=github) | 5-5-6 | **20** |
+| [Premier League](https://pankou.me/league/premier-league) | #11 | [Tottenham Hotspur](https://pankou.me/team/tottenham-hotspur?utm_source=github) | 6-5-6 | **23** |
+| [Premier League](https://pankou.me/league/premier-league) | #12 | [AFC Bournemouth](https://pankou.me/team/afc-bournemouth?utm_source=github) | 6-5-6 | **23** |
 | [Premier League](https://pankou.me/league/premier-league) | #13 | [Nottingham Forest](https://pankou.me/team/nottingham-forest?utm_source=github) | 4-6-6 | **18** |
-| [Premier League](https://pankou.me/league/premier-league) | #14 | [Everton](https://pankou.me/team/everton?utm_source=github) | 4-6-6 | **18** |
-| [Premier League](https://pankou.me/league/premier-league) | #15 | [Coventry City](https://pankou.me/team/coventry-city?utm_source=github) | 5-1-10 | **16** |
-| [Premier League](https://pankou.me/league/premier-league) | #16 | [Sunderland](https://pankou.me/team/sunderland?utm_source=github) | 3-5-8 | **14** |
-| [Premier League](https://pankou.me/league/premier-league) | #17 | [Fulham](https://pankou.me/team/fulham?utm_source=github) | 2-7-7 | **13** |
-| [Premier League](https://pankou.me/league/premier-league) | #18 | [Crystal Palace](https://pankou.me/team/crystal-palace?utm_source=github) | 3-3-10 | **12** |
-| [Premier League](https://pankou.me/league/premier-league) | #19 | [Ipswich Town](https://pankou.me/team/ipswich-town?utm_source=github) | 3-3-10 | **12** |
+| [Premier League](https://pankou.me/league/premier-league) | #14 | [Everton](https://pankou.me/team/everton?utm_source=github) | 4-6-7 | **18** |
+| [Premier League](https://pankou.me/league/premier-league) | #15 | [Sunderland](https://pankou.me/team/sunderland?utm_source=github) | 4-5-8 | **17** |
+| [Premier League](https://pankou.me/league/premier-league) | #16 | [Coventry City](https://pankou.me/team/coventry-city?utm_source=github) | 5-1-10 | **16** |
+| [Premier League](https://pankou.me/league/premier-league) | #17 | [Fulham](https://pankou.me/team/fulham?utm_source=github) | 2-7-8 | **13** |
+| [Premier League](https://pankou.me/league/premier-league) | #18 | [Ipswich Town](https://pankou.me/team/ipswich-town?utm_source=github) | 3-4-10 | **13** |
+| [Premier League](https://pankou.me/league/premier-league) | #19 | [Crystal Palace](https://pankou.me/team/crystal-palace?utm_source=github) | 3-3-10 | **12** |
 | [Premier League](https://pankou.me/league/premier-league) | #20 | [Manchester United](https://pankou.me/team/manchester-united?utm_source=github) | 2-5-9 | **11** |
 | [La Liga](https://pankou.me/league/la-liga) | #1 | [Barcelona](https://pankou.me/team/barcelona?utm_source=github) | 17-0-1 | **51** |
 | [La Liga](https://pankou.me/league/la-liga) | #2 | [Real Madrid](https://pankou.me/team/real-madrid?utm_source=github) | 14-1-3 | **43** |
