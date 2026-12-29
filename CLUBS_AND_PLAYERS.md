@@ -1,4 +1,4 @@
-# Evergreen Top-5 European Clubs & Top Scorers Directory (2026-12-28)
+# Evergreen Top-5 European Clubs & Top Scorers Directory (2026-12-29)
 
 Auto-synced twice daily by **[Pankou AI Quant](https://pankou.me)**. Every link points to a live, free server-rendered analytics hub.
 
@@ -30,6 +30,7 @@ Auto-synced twice daily by **[Pankou AI Quant](https://pankou.me)**. Every link 
 | [Roberto Fernández](https://pankou.me/player/roberto-fernandez?utm_source=github) | [Espanyol](https://pankou.me/team/espanyol) | [La Liga](https://pankou.me/league/la-liga) | 17 | **9** | 1 |
 | [Antonio Raimondo](https://pankou.me/player/antonio-raimondo?utm_source=github) | [Frosinone](https://pankou.me/team/frosinone) | [Serie A](https://pankou.me/league/serie-a) | 13 | **9** | 0 |
 | [Phillip Tietz](https://pankou.me/player/phillip-tietz?utm_source=github) | [Mainz](https://pankou.me/team/mainz) | [Bundesliga](https://pankou.me/league/bundesliga) | 14 | **9** | 0 |
+| [João Pedro](https://pankou.me/player/joao-pedro?utm_source=github) | [Chelsea](https://pankou.me/team/chelsea) | [Premier League](https://pankou.me/league/premier-league) | 8 | **8** | 3 |
 | [Christopher Nkunku](https://pankou.me/player/christopher-nkunku?utm_source=github) | [RB Leipzig](https://pankou.me/team/rb-leipzig) | [Bundesliga](https://pankou.me/league/bundesliga) | 12 | **8** | 3 |
 | [Harvey Barnes](https://pankou.me/player/harvey-barnes?utm_source=github) | [Newcastle United](https://pankou.me/team/newcastle-united) | [Premier League](https://pankou.me/league/premier-league) | 17 | **8** | 3 |
 | [Younes Ebnoutalib](https://pankou.me/player/younes-ebnoutalib?utm_source=github) | [Eintracht Frankfurt](https://pankou.me/team/eintracht-frankfurt) | [Bundesliga](https://pankou.me/league/bundesliga) | 14 | **8** | 2 |
@@ -41,7 +42,7 @@ Auto-synced twice daily by **[Pankou AI Quant](https://pankou.me)**. Every link 
 | [Alysson](https://pankou.me/player/alysson?utm_source=github) | [Aston Villa](https://pankou.me/team/aston-villa) | [Premier League](https://pankou.me/league/premier-league) | 15 | **8** | 0 |
 | [Lautaro Martínez](https://pankou.me/player/lautaro-martinez?utm_source=github) | [Internazionale](https://pankou.me/team/internazionale) | [Serie A](https://pankou.me/league/serie-a) | 10 | **7** | 5 |
 | [Tijjani Noslin](https://pankou.me/player/tijjani-noslin?utm_source=github) | [Lazio](https://pankou.me/team/lazio) | [Serie A](https://pankou.me/league/serie-a) | 15 | **7** | 5 |
-| [Bruno Fernandes](https://pankou.me/player/bruno-fernandes?utm_source=github) | [Manchester United](https://pankou.me/team/manchester-united) | [Premier League](https://pankou.me/league/premier-league) | 15 | **7** | 4 |
+| [Bruno Fernandes](https://pankou.me/player/bruno-fernandes?utm_source=github) | [Manchester United](https://pankou.me/team/manchester-united) | [Premier League](https://pankou.me/league/premier-league) | 16 | **7** | 5 |
 | [Álex Baena](https://pankou.me/player/alex-baena?utm_source=github) | [Atlético Madrid](https://pankou.me/team/atletico-madrid) | [La Liga](https://pankou.me/league/la-liga) | 16 | **7** | 4 |
 | [Michael Olise](https://pankou.me/player/michael-olise?utm_source=github) | [Bayern Munich](https://pankou.me/team/bayern-munich) | [Bundesliga](https://pankou.me/league/bundesliga) | 12 | **7** | 3 |
 | [Said El Mala](https://pankou.me/player/said-el-mala?utm_source=github) | [FC Cologne](https://pankou.me/team/fc-cologne) | [Bundesliga](https://pankou.me/league/bundesliga) | 13 | **7** | 3 |
@@ -51,11 +52,10 @@ Auto-synced twice daily by **[Pankou AI Quant](https://pankou.me)**. Every link 
 | [Thierno Barry](https://pankou.me/player/thierno-barry?utm_source=github) | [Everton](https://pankou.me/team/everton) | [Premier League](https://pankou.me/league/premier-league) | 17 | **7** | 2 |
 | [Christian Pulisic](https://pankou.me/player/christian-pulisic?utm_source=github) | [AC Milan](https://pankou.me/team/ac-milan) | [Serie A](https://pankou.me/league/serie-a) | 13 | **7** | 1 |
 | [Tasos Douvikas](https://pankou.me/player/tasos-douvikas?utm_source=github) | [Como](https://pankou.me/team/como) | [Serie A](https://pankou.me/league/serie-a) | 16 | **7** | 1 |
+| [Kai Havertz](https://pankou.me/player/kai-havertz?utm_source=github) | [Arsenal](https://pankou.me/team/arsenal) | [Premier League](https://pankou.me/league/premier-league) | 17 | **7** | 1 |
 | [Boulaye Dia](https://pankou.me/player/boulaye-dia?utm_source=github) | [Stade Rennais](https://pankou.me/team/stade-rennais) | [Ligue 1](https://pankou.me/league/ligue-1) | 12 | **7** | 0 |
 | [Cameron Archer](https://pankou.me/player/cameron-archer?utm_source=github) | [AJ Auxerre](https://pankou.me/team/aj-auxerre) | [Ligue 1](https://pankou.me/league/ligue-1) | 12 | **7** | 0 |
 | [Felix Nmecha](https://pankou.me/player/felix-nmecha?utm_source=github) | [Borussia Dortmund](https://pankou.me/team/borussia-dortmund) | [Bundesliga](https://pankou.me/league/bundesliga) | 13 | **7** | 0 |
-| [Yuito Suzuki](https://pankou.me/player/yuito-suzuki?utm_source=github) | [SC Freiburg](https://pankou.me/team/sc-freiburg) | [Bundesliga](https://pankou.me/league/bundesliga) | 13 | **7** | 0 |
-| [Alexander Isak](https://pankou.me/player/alexander-isak?utm_source=github) | [Liverpool](https://pankou.me/team/liverpool) | [Premier League](https://pankou.me/league/premier-league) | 16 | **7** | 0 |
 
 ## Top-5 European Club Hubs
 
