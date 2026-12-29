@@ -1,13 +1,18 @@
 Date_UTC,League,Home_Team,Away_Team,Model_14D_Call,Decimal_Odds,Full_Time_Score,Primary_Result,Exact_Score_Hit
 2026-12-26,A-League Men,Western Sydney,Newcastle Jets,1X (Home / Draw),1.52,4:2,WIN,NO
 2026-12-26,Premier League,Aston Villa,Leeds Utd,1X (Home / Draw),1.95,2:0,WIN,YES
+2026-12-26,Championship,Sheffield Utd,Middlesbrough,X2 (Draw / Away),3.3,1:0,LOSS,NO
 2026-12-26,Championship,Bolton Wanderers,Burnley,1X (Home / Draw),2.25,2:1,WIN,YES
 2026-12-26,Premier League,Everton,Sunderland,1X (Home / Draw),4.5,0:2,LOSS,NO
 2026-12-26,Premier League,Tottenham,Bournemouth,1X (Home / Draw),2.08,1:0,WIN,NO
 2026-12-26,Premier League,Ipswich Town,Brentford FC,X2 (Draw / Away),4.12,0:0,WIN,NO
+2026-12-26,Championship,Preston,Derby County,1X (Home / Draw),2.9,1:1,WIN,YES
 2026-12-26,Championship,Stoke City,Wrexham,1X (Home / Draw),3.76,1:2,LOSS,NO
 2026-12-26,Championship,West Ham,Norwich,1X (Home / Draw),3.65,1:1,WIN,YES
 2026-12-26,Championship,Wolves,Swansea,1X (Home / Draw),4.15,2:2,WIN,NO
+2026-12-26,Championship,Cardiff City,Millwall,1X (Home / Draw),3.28,0:1,LOSS,NO
+2026-12-26,Championship,Blackburn,Birmingham City,X2 (Draw / Away),1.9,0:2,WIN,YES
+2026-12-26,Championship,Lincoln City,West Bromwich Albion,X2 (Draw / Away),3.05,0:0,WIN,NO
 2026-12-26,Championship,Charlton Athletic,Southampton,X2 (Draw / Away),3.7,2:1,LOSS,NO
 2026-12-26,Premier League,Hull City,Liverpool,Away Win (Liverpool),4.45,1:1,LOSS,NO
 2026-12-26,Premier League,Newcastle,Man City,X2 (Draw / Away),1.73,1:2,WIN,YES

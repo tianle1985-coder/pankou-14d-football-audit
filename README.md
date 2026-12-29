@@ -2,7 +2,7 @@
 
 ![Last Sync](https://img.shields.io/badge/Last%20Sync-2026-12-29-00e599?style=flat-square)
 ![7D Verified Hit Rate](https://img.shields.io/badge/7D%20Verified%20Accuracy-73.3%25-38bdf8?style=flat-square)
-![Historical Sample](https://img.shields.io/badge/Calibrated%20Sample-53,303%20Matches-fbbf24?style=flat-square)
+![Historical Sample](https://img.shields.io/badge/Calibrated%20Sample-53,304%20Matches-fbbf24?style=flat-square)
 ![License](https://img.shields.io/badge/Data%20License-MIT-94a3b8?style=flat-square)
 
 Public, append-only statistical audit ledger and open Bivariate Poisson / xG dataset published daily by **[Pankou AI Quant](https://pankou.me)**.
@@ -13,10 +13,10 @@ Every settled match — **wins and losses alike** — is logged here in plain CS
 
 ## Live 7-Day Rolling Audit Summary
 
-- **Last Updated:** `2026-12-29 09:15 UTC`
+- **Last Updated:** `2026-12-29 12:05 UTC`
 - **7-Day Verified Accuracy:** **73.3%** (`22 / 30` settled calls)
 - **7-Day Exact Score Hits:** **12**
-- **Active Coverage:** `11` global leagues · `53,303` historical matches calibrated
+- **Active Coverage:** `11` global leagues · `53,304` historical matches calibrated
 
 | Date (UTC) | Verified Hits / Settled | Accuracy | Exact Scores | Raw Audit File |
 | :--- | :---: | :---: | :---: | :---: |
@@ -36,21 +36,21 @@ Every settled match — **wins and losses alike** — is logged here in plain CS
 
 | Date | League | Fixture (Club Hubs) | 14D Primary Call | Top Exact Score | Live Matrix |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| `2026-12-29` | [A-League](https://pankou.me/league/a-league-men) | [Melbourne Victory](https://pankou.me/team/melbourne-victory) vs [Wellington Phoenix](https://pankou.me/team/wellington-phoenix) | **12 (No Draw)** (72.9%) | `1-1` (xG 2.52) | [4×4 Matrix](https://pankou.me/match/melbourne-victory-vs-wellington-phoenix-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Premier League](https://pankou.me/league/premier-league) | [Hull City](https://pankou.me/team/hull-city) vs [Leeds Utd](https://pankou.me/team/leeds-utd) | **X2 (Draw / Away)** (80.2%) | `0-1` (xG 2.34) | [4×4 Matrix](https://pankou.me/match/hull-city-vs-leeds-utd-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Premier League](https://pankou.me/league/premier-league) | [Tottenham](https://pankou.me/team/tottenham-hotspur) vs [Brighton](https://pankou.me/team/brighton-hove-albion) | **X2 (Draw / Away)** (68.2%) | `1-1` (xG 2.49) | [4×4 Matrix](https://pankou.me/match/tottenham-vs-brighton-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Premier League](https://pankou.me/league/premier-league) | [Everton](https://pankou.me/team/everton) vs [Man City](https://pankou.me/team/manchester-city) | **X2 (Draw / Away)** (84.9%) | `1-2` (xG 2.94) | [4×4 Matrix](https://pankou.me/match/everton-vs-man-city-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Wrexham](https://pankou.me/team/wrexham) vs [Blackburn](https://pankou.me/team/blackburn-rovers) | **1X (Home / Draw)** (80.1%) | `1-1` (xG 2.47) | [4×4 Matrix](https://pankou.me/match/wrexham-vs-blackburn-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Burnley](https://pankou.me/team/burnley) vs [Lincoln City](https://pankou.me/team/lincoln-city) | **1X (Home / Draw)** (69.8%) | `1-1` (xG 2.58) | [4×4 Matrix](https://pankou.me/match/burnley-vs-lincoln-city-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Norwich](https://pankou.me/team/norwich-city) vs [Charlton Athletic](https://pankou.me/team/charlton-athletic) | **1X (Home / Draw)** (85.7%) | `2-1` (xG 2.88) | [4×4 Matrix](https://pankou.me/match/norwich-vs-charlton-athletic-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Swansea](https://pankou.me/team/swansea-city) vs [QPR](https://pankou.me/team/queens-park-rangers) | **1X (Home / Draw)** (76.5%) | `2-1` (xG 2.68) | [4×4 Matrix](https://pankou.me/match/swansea-vs-qpr-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Watford](https://pankou.me/team/watford) vs [Wolves](https://pankou.me/team/wolverhampton-wanderers) | **X2 (Draw / Away)** (86.3%) | `1-2` (xG 2.81) | [4×4 Matrix](https://pankou.me/match/watford-vs-wolves-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Southampton](https://pankou.me/team/southampton) vs [West Ham](https://pankou.me/team/west-ham-united) | **X2 (Draw / Away)** (62.4%) | `1-1` (xG 2.88) | [4×4 Matrix](https://pankou.me/match/southampton-vs-west-ham-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Wrexham](https://pankou.me/team/wrexham) vs [Blackburn Rovers](https://pankou.me/team/blackburn-rovers) | **1X (Home / Draw)** (79.3%) | `1-0` (xG 2.39) | [4×4 Matrix](https://pankou.me/match/wrexham-vs-blackburn-rovers-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Bristol City](https://pankou.me/team/bristol-city) vs [Stoke City](https://pankou.me/team/stoke-city) | **12 (No Draw)** (72.1%) | `1-1` (xG 2.39) | [4×4 Matrix](https://pankou.me/match/bristol-city-vs-stoke-city-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Derby County](https://pankou.me/team/derby-county) vs [Sheffield United](https://pankou.me/team/sheffield-united) | **12 (No Draw)** (71.7%) | `1-1` (xG 2.34) | [4×4 Matrix](https://pankou.me/match/derby-county-vs-sheffield-united-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Middlesbrough](https://pankou.me/team/middlesbrough) vs [Bolton Wanderers](https://pankou.me/team/bolton-wanderers) | **Home Win (Middlesbrough)** (70.8%) | `2-0` (xG 3.32) | [4×4 Matrix](https://pankou.me/match/middlesbrough-vs-bolton-wanderers-2026-12-29?utm_source=github) |
-| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Millwall](https://pankou.me/team/millwall) vs [Portsmouth](https://pankou.me/team/portsmouth) | **1X (Home / Draw)** (76.4%) | `1-0` (xG 2.4) | [4×4 Matrix](https://pankou.me/match/millwall-vs-portsmouth-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Premier League](https://pankou.me/league/premier-league) | [Hull City](https://pankou.me/team/hull-city) vs [Leeds Utd](https://pankou.me/team/leeds-utd) | **X2 (Draw / Away)** (80.3%) | `0-1` (xG 2.35) | [4×4 Matrix](https://pankou.me/match/hull-city-vs-leeds-utd-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Premier League](https://pankou.me/league/premier-league) | [Tottenham](https://pankou.me/team/tottenham-hotspur) vs [Brighton](https://pankou.me/team/brighton-hove-albion) | **X2 (Draw / Away)** (70.3%) | `1-1` (xG 2.6) | [4×4 Matrix](https://pankou.me/match/tottenham-vs-brighton-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Premier League](https://pankou.me/league/premier-league) | [Everton](https://pankou.me/team/everton) vs [Man City](https://pankou.me/team/manchester-city) | **Away Win (Man City)** (64.6%) | `1-2` (xG 2.96) | [4×4 Matrix](https://pankou.me/match/everton-vs-man-city-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Wrexham](https://pankou.me/team/wrexham) vs [Blackburn](https://pankou.me/team/blackburn-rovers) | **1X (Home / Draw)** (80.6%) | `1-1` (xG 2.42) | [4×4 Matrix](https://pankou.me/match/wrexham-vs-blackburn-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Burnley](https://pankou.me/team/burnley) vs [Lincoln City](https://pankou.me/team/lincoln-city) | **1X (Home / Draw)** (69.7%) | `1-1` (xG 2.59) | [4×4 Matrix](https://pankou.me/match/burnley-vs-lincoln-city-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Middlesbrough](https://pankou.me/team/middlesbrough) vs [Bolton Wanderers](https://pankou.me/team/bolton-wanderers) | **Home Win (Middlesbrough)** (76.2%) | `2-1` (xG 3.1) | [4×4 Matrix](https://pankou.me/match/middlesbrough-vs-bolton-wanderers-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Norwich](https://pankou.me/team/norwich-city) vs [Charlton Athletic](https://pankou.me/team/charlton-athletic) | **1X (Home / Draw)** (85.1%) | `2-1` (xG 2.8) | [4×4 Matrix](https://pankou.me/match/norwich-vs-charlton-athletic-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Swansea](https://pankou.me/team/swansea-city) vs [QPR](https://pankou.me/team/queens-park-rangers) | **1X (Home / Draw)** (75.9%) | `1-1` (xG 2.78) | [4×4 Matrix](https://pankou.me/match/swansea-vs-qpr-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Derby County](https://pankou.me/team/derby-county) vs [Sheffield Utd](https://pankou.me/team/sheffield-united) | **X2 (Draw / Away)** (73.2%) | `1-1` (xG 2.36) | [4×4 Matrix](https://pankou.me/match/derby-county-vs-sheffield-utd-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Bristol City](https://pankou.me/team/bristol-city) vs [Stoke City](https://pankou.me/team/stoke-city) | **X2 (Draw / Away)** (68.6%) | `1-1` (xG 2.49) | [4×4 Matrix](https://pankou.me/match/bristol-city-vs-stoke-city-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Millwall](https://pankou.me/team/millwall) vs [Portsmouth](https://pankou.me/team/portsmouth) | **1X (Home / Draw)** (78.6%) | `1-1` (xG 2.45) | [4×4 Matrix](https://pankou.me/match/millwall-vs-portsmouth-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Watford](https://pankou.me/team/watford) vs [Wolves](https://pankou.me/team/wolverhampton-wanderers) | **X2 (Draw / Away)** (86.8%) | `1-2` (xG 2.82) | [4×4 Matrix](https://pankou.me/match/watford-vs-wolves-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Birmingham City](https://pankou.me/team/birmingham-city) vs [Cardiff City](https://pankou.me/team/cardiff-city) | **12 (No Draw)** (79.9%) | `2-1` (xG 3.4) | [4×4 Matrix](https://pankou.me/match/birmingham-city-vs-cardiff-city-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Southampton](https://pankou.me/team/southampton) vs [West Ham](https://pankou.me/team/west-ham-united) | **X2 (Draw / Away)** (63.0%) | `1-1` (xG 2.87) | [4×4 Matrix](https://pankou.me/match/southampton-vs-west-ham-2026-12-29?utm_source=github) |
+| `2026-12-29` | [Championship](https://pankou.me/league/championship) | [Wrexham](https://pankou.me/team/wrexham) vs [Blackburn Rovers](https://pankou.me/team/blackburn-rovers) | **1X (Home / Draw)** (79.6%) | `1-0` (xG 2.37) | [4×4 Matrix](https://pankou.me/match/wrexham-vs-blackburn-rovers-2026-12-29?utm_source=github) |
 
 ---
 
@@ -58,18 +58,18 @@ Every settled match — **wins and losses alike** — is logged here in plain CS
 
 | Date | League | Verified Match Audit | FT | Pre-Match 14D Call | Outcome |
 | :--- | :--- | :--- | :---: | :--- | :---: |
+| `2026-12-28` | A-League Men | [Sydney FC vs Macarthur FC](https://pankou.me/match/sydney-fc-vs-macarthur-fc-2026-12-28?utm_source=github) | `1:1` | 1X (Home / Draw) (@3.52) | 🎯 EXACT |
+| `2026-12-28` | Liga Portugal | [CS Maritimo vs Braga](https://pankou.me/match/cs-maritimo-vs-braga-2026-12-28?utm_source=github) | `0:2` | Away Win (Braga) (@1.49) | 🎯 EXACT |
 | `2026-12-28` | Liga Portugal | [Gil Vicente vs Arouca](https://pankou.me/match/gil-vicente-vs-arouca-2026-12-28?utm_source=github) | `1:1` | 1X (Home / Draw) (@2.77) | 🎯 EXACT |
+| `2026-12-28` | Liga Portugal | [FC Porto vs CD Nacional](https://pankou.me/match/fc-porto-vs-cd-nacional-2026-12-28?utm_source=github) | `3:1` | 1X (Home / Draw) (@1.78) | 🎯 EXACT |
 | `2026-12-27` | A-League Men | [Melbourne City vs Auckland FC](https://pankou.me/match/melbourne-city-vs-auckland-fc-2026-12-27?utm_source=github) | `3:0` | 1X (Home / Draw) (@1.94) | ✅ WIN |
 | `2026-12-27` | A-League Men | [Adelaide United vs Central Coast](https://pankou.me/match/adelaide-united-vs-central-coast-2026-12-27?utm_source=github) | `3:0` | 1X (Home / Draw) (@1.72) | ✅ WIN |
 | `2026-12-27` | Premier League | [Coventry vs Chelsea](https://pankou.me/match/coventry-vs-chelsea-2026-12-27?utm_source=github) | `1:3` | X2 (Draw / Away) (@1.46) | ✅ WIN |
 | `2026-12-27` | Liga Portugal | [Santa Clara vs Estrela Amadora](https://pankou.me/match/santa-clara-vs-estrela-amadora-2026-12-27?utm_source=github) | `4:0` | 1X (Home / Draw) (@1.79) | ✅ WIN |
+| `2026-12-27` | Premier League | [Man Utd vs Nottingham Forest](https://pankou.me/match/man-utd-vs-nottingham-forest-2026-12-27?utm_source=github) | `2:0` | 1X (Home / Draw) (@1.83) | 🎯 EXACT |
 | `2026-12-27` | Premier League | [Crystal Palace vs Arsenal](https://pankou.me/match/crystal-palace-vs-arsenal-2026-12-27?utm_source=github) | `1:1` | Away Win (Arsenal) (@5.2) | ❌ LOSS |
 | `2026-12-26` | A-League Men | [Western Sydney vs Newcastle Jets](https://pankou.me/match/western-sydney-vs-newcastle-jets-2026-12-26?utm_source=github) | `4:2` | 1X (Home / Draw) (@1.52) | ✅ WIN |
 | `2026-12-26` | Premier League | [Aston Villa vs Leeds Utd](https://pankou.me/match/aston-villa-vs-leeds-utd-2026-12-26?utm_source=github) | `2:0` | 1X (Home / Draw) (@1.95) | 🎯 EXACT |
-| `2026-12-26` | Championship | [Bolton Wanderers vs Burnley](https://pankou.me/match/bolton-wanderers-vs-burnley-2026-12-26?utm_source=github) | `2:1` | 1X (Home / Draw) (@2.25) | 🎯 EXACT |
-| `2026-12-26` | Premier League | [Everton vs Sunderland](https://pankou.me/match/everton-vs-sunderland-2026-12-26?utm_source=github) | `0:2` | 1X (Home / Draw) (@4.5) | ❌ LOSS |
-| `2026-12-26` | Premier League | [Tottenham vs Bournemouth](https://pankou.me/match/tottenham-vs-bournemouth-2026-12-26?utm_source=github) | `1:0` | 1X (Home / Draw) (@2.08) | ✅ WIN |
-| `2026-12-26` | Premier League | [Ipswich Town vs Brentford FC](https://pankou.me/match/ipswich-town-vs-brentford-fc-2026-12-26?utm_source=github) | `0:0` | X2 (Draw / Away) (@4.12) | ✅ WIN |
 
 ---
 
