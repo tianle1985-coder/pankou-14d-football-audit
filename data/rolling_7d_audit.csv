@@ -1,4 +1,20 @@
 Date_UTC,League,Home_Team,Away_Team,Model_14D_Call,Decimal_Odds,Full_Time_Score,Primary_Result,Exact_Score_Hit
+2026-12-29,A-League Men,Melbourne Victory,Wellington Phoenix,1X (Home / Draw),2.65,1:2,LOSS,NO
+2026-12-29,Championship,Wrexham,Blackburn,1X (Home / Draw),4.8,0:1,LOSS,NO
+2026-12-29,Liga Portugal,Casa Pia,Famalicao,X2 (Draw / Away),2.92,2:2,WIN,NO
+2026-12-29,Premier League,Hull City,Leeds Utd,X2 (Draw / Away),1.69,0:5,WIN,NO
+2026-12-29,Championship,Burnley,Lincoln City,1X (Home / Draw),2.05,1:0,WIN,NO
+2026-12-29,Championship,Middlesbrough,Bolton Wanderers,Home Win (Middlesbrough),1.24,3:2,WIN,NO
+2026-12-29,Championship,Norwich,Charlton Athletic,1X (Home / Draw),1.4,1:0,WIN,NO
+2026-12-29,Championship,Swansea,QPR,1X (Home / Draw),3.2,2:2,WIN,NO
+2026-12-29,Championship,Derby County,Sheffield Utd,X2 (Draw / Away),3.06,2:2,WIN,NO
+2026-12-29,Championship,Bristol City,Stoke City,X2 (Draw / Away),2.0,0:3,WIN,NO
+2026-12-29,Championship,Millwall,Portsmouth,1X (Home / Draw),1.88,4:2,WIN,NO
+2026-12-29,Championship,Watford,Wolves,X2 (Draw / Away),4.0,0:0,WIN,NO
+2026-12-29,Championship,Birmingham City,Cardiff City,12 (No Draw),3.42,3:4,WIN,NO
+2026-12-29,Premier League,Everton,Man City,X2 (Draw / Away),4.22,0:0,WIN,NO
+2026-12-29,Championship,Southampton,West Ham,1X (Home / Draw),2.37,0:3,LOSS,NO
+2026-12-29,Liga Portugal,Benfica,Sporting CP,1X (Home / Draw),1.58,3:1,WIN,NO
 2026-12-28,A-League Men,Sydney FC,Macarthur FC,1X (Home / Draw),3.52,1:1,WIN,YES
 2026-12-28,Liga Portugal,CS Maritimo,Braga,Away Win (Braga),1.49,0:2,WIN,YES
 2026-12-28,Liga Portugal,Gil Vicente,Arouca,1X (Home / Draw),2.77,1:1,WIN,YES
@@ -26,6 +42,3 @@ Date_UTC,League,Home_Team,Away_Team,Model_14D_Call,Decimal_Odds,Full_Time_Score,
 2026-12-26,Championship,Charlton Athletic,Southampton,X2 (Draw / Away),3.7,2:1,LOSS,NO
 2026-12-26,Premier League,Hull City,Liverpool,Away Win (Liverpool),4.45,1:1,LOSS,NO
 2026-12-26,Premier League,Newcastle,Man City,X2 (Draw / Away),1.73,1:2,WIN,YES
-2026-12-22,Liga Portugal,Braga,Academico Viseu,Home Win (Braga),1.28,3:2,WIN,NO
-2026-12-22,Global League,Inter Milan,Lazio,1X (Home / Draw),3.75,1:2,LOSS,NO
-2026-12-22,Liga Portugal,Sporting CP,Estoril Praia,1X (Home / Draw),1.78,3:1,WIN,YES
