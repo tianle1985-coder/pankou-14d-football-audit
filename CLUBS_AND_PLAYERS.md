@@ -1,4 +1,4 @@
-# Evergreen Top-5 European Clubs & Top Scorers Directory (2027-01-01)
+# Evergreen Top-5 European Clubs & Top Scorers Directory (2027-01-02)
 
 Auto-synced twice daily by **[Pankou AI Quant](https://pankou.me)**. Every link points to a live, free server-rendered analytics hub.
 
